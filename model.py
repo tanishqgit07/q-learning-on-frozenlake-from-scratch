@@ -23,8 +23,21 @@ def max_q_value(q_table, state):
     pass
     return np.max(q_table[state])
 
-# Step 3 - greedy_action (not yet solved)
-# TODO: implement
+# Step 3 - greedy_action
+import numpy as np
+
+def greedy_action(q_table, state):
+    """Return the action index with the highest Q value at the given state."""
+    # TODO: return argmax over the action axis for this state's Q values
+    pass
+    best=0
+    max_ac=q_table[state][0]
+    for i in range(len(q_table[state])):
+        if q_table[state][i]>max_ac:
+            max_ac=q_table[state][i]
+            best=i
+    
+    return best
 
 # Step 4 - sample_random_action (not yet solved)
 # TODO: implement
