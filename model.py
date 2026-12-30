@@ -39,8 +39,11 @@ def greedy_action(q_table, state):
     
     return best
 
-# Step 4 - sample_random_action (not yet solved)
-# TODO: implement
+# Step 4 - sample_random_action
+def sample_random_action(action_space):
+    # TODO: draw a uniformly random action from the given Gymnasium action space
+    pass
+    return int(action_space.sample())
 
 # Step 5 - should_explore (not yet solved)
 # TODO: implement
